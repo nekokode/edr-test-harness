@@ -1,13 +1,3 @@
-"""
-peek.py — quick look inside a binary.
-
-Doesn't disassemble anything. Just pulls the obvious stuff:
-format, sections, hashes, entropy, strings, and a few red flags
-that make you go "hmm".
-
-Usage: python peek.py <file>
-"""
-
 import argparse
 import hashlib
 import math
